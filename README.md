@@ -94,7 +94,7 @@ index (`/kb/topics.json`), the search index, and the per-article raw Markdown at
 Tool-using clients can connect to the remote MCP server (Streamable HTTP) instead:
 
 ```
-https://lagunabeach-mcp.d3v-m0nk3y.workers.dev
+https://lagunabeach-mcp.new-address-needed.invalid
 ```
 
 There is also a human-readable [`/ai`](https://lagunabeach.md/ai) page explaining
