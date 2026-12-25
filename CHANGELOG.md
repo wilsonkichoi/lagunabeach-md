@@ -13,6 +13,14 @@ framework release.
 
 ### Changed
 
+- **Media files carry no hidden data, and CI keeps it that way.** All 19 pictures,
+  icons, and sounds in the repository were checked. One held hidden data:
+  `dev_docs/diagrams/data-flow.drawio.png` contained a second copy of the diagram's
+  editable source, now removed; the picture is unchanged and the source stays in
+  `data-flow.drawio`. `.agent-toolkit/scripts/check-media-metadata.mjs`, run by
+  `instance-guards.yml` on every PR, rejects any picture, sound, or video that carries
+  more than its content and color profile. Git history was not rewritten.
+
 - **Framework skills moved into the shared agent namespace.** LB now inherits
   them under `.agents/skills/`, with `sekai-` prefixed folder names, YAML names,
   invocation names, and cross-skill references. Codex discovers the standard

@@ -34,3 +34,10 @@ jobs:
       # self-test step existed to cover.
       - name: Instance-owned planning documents (with non-vacuity self-test)
         run: bash .agent-toolkit/scripts/check-instance-owned-docs.sh --selftest
+
+      # Lives in this job, not one of its own, because this job's name is a required
+      # status check on `main`: a finding here blocks the merge, while a new job would
+      # only turn red beside it.
+      - name: No hidden data in pictures, sounds, or videos (with self-test)
+        if: ${{ !cancelled() }}
+        run: node .agent-toolkit/scripts/check-media-metadata.mjs --selftest
