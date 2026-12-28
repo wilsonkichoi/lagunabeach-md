@@ -342,14 +342,14 @@ const config: PlaceConfig = {
     },
   },
   workers: {
-    feedback: 'https://lagunabeach-feedback.new-address-needed.invalid',
+    feedback: 'https://lagunabeach-feedback.42init.workers.dev',
     feedbackDatabaseId: 'ffa96a9b-e6fc-48d5-b520-3eddb03021d0',
-    chat: 'https://lagunabeach-chat.new-address-needed.invalid',
+    chat: 'https://lagunabeach-chat.42init.workers.dev',
     chatDatabaseId: '79aa214d-83d4-44da-b751-837e9f3375b3',
     chatRateLimitMax: 30,
     chatRateLimitWindowSeconds: 1800,
-    og: 'https://lagunabeach-og.new-address-needed.invalid',
-    mcp: 'https://lagunabeach-mcp.new-address-needed.invalid',
+    og: 'https://lagunabeach-og.42init.workers.dev',
+    mcp: 'https://lagunabeach-mcp.42init.workers.dev',
     mcpDatabaseId: 'c467c002-e2b2-486b-bb9a-11279c1eb305',
   },
   analytics: {
