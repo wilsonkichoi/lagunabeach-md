@@ -66,6 +66,12 @@ repositories: a statement lives in exactly one of them.
   `.github/workflows/instance-guards.yml`. Guards that only make sense for this
   instance live here rather than in the framework-owned `deploy.yml`, so a tag merge
   never conflicts with them and adopters never inherit them.
+- **Hidden data in media:** a picture, sound, or video enters this repository only after
+  its hidden data (GPS, capture time, device, author, editing history) is removed. Copy
+  any credit or license that exists only inside the file into the article first. Check
+  before committing with `node .agent-toolkit/scripts/check-media-metadata.mjs`, which
+  prints how to clean each file it rejects; CI runs the same check on every PR. Sounds
+  added with `npm run sounds:add` are already clean.
 - **Architecture diagrams (engineering SSOT):** `dev_docs/diagrams/*.drawio`.
 
 ## Environment variable
